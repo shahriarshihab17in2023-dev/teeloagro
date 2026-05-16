@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teelo Agro | Premium Animal Silage Solutions</title>
+    <style>
+        /* Global Reset & Agriculture Theme Branding */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; color: #2c3e50; background-color: #f4f9f4; line-height: 1.7; }
+        
+        /* Fixed Header Navigation */
+        header { background: rgba(20, 51, 20, 0.96); backdrop-filter: blur(8px); color: white; padding: 12px 0; position: sticky; top: 0; z-index: 1000; border-bottom: 2px solid #2e7d32; }
+        .nav-container { max-width: 1200px; margin: auto; display: flex; justify-content: space-between; align-items: center; padding: 0 20px; }
+        
+        /* Brand Identity & Logo Styling */
+        .brand-box { display: flex; align-items: center; gap: 12px; }
+        .company-logo { height: 50px; width: auto; object-fit: contain; border-radius: 4px; }
+        .logo { font-size: 24px; font-weight: 800; letter-spacing: -0.5px; color: #ffffff; }
+        .logo span { color: #81c784; }
+        
+        nav a { color: #e8f5e9; margin-left: 25px; text-decoration: none; font-weight: 600; font-size: 15px; transition: color 0.2s; }
+        nav a:hover { color: #81c784; }
+        
+        /* Agro Hero Section */
+        .hero { background: linear-gradient(135deg, #1b5e20 0%, #0d2310 100%); color: white; padding: 120px 20px; text-align: center; position: relative; }
+        .hero h2 { font-size: 46px; font-weight: 800; letter-spacing: -1px; margin-bottom: 20px; line-height: 1.2; }
+        .hero p { font-size: 19px; color: #c8e6c9; max-width: 650px; margin: 0 auto 35px auto; }
+        .btn { background: #4caf50; color: white; padding: 14px 28px; text-decoration: none; font-weight: 700; border-radius: 6px; transition: all 0.2s; display: inline-block; box-shadow: 0 4px 14px rgba(76, 175, 80, 0.4); }
+        .btn:hover { background: #388e3c; transform: translateY(-1px); box-shadow: 0 6px 20px rgba(76, 175, 80, 0.6); }
+        
+        /* Layout Containment */
+        .container { max-width: 1200px; margin: auto; padding: 80px 20px; }
+        .section-header { text-align: center; max-width: 700px; margin: 0 auto 60px auto; }
+        .section-header h2 { font-size: 36px; font-weight: 800; color: #1b5e20; letter-spacing: -0.5px; margin-bottom: 15px; }
+        .section-header p { font-size: 16px; color: #556b2f; }
+        
+        /* Silage Product Grid */
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card { background: white; border: 1px solid #c8e6c9; padding: 40px 30px; border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.02); transition: all 0.3s; }
+        .card:hover { transform: translateY(-4px); box-shadow: 0 12px 20px -3px rgba(27,94,32,0.1); border-color: #81c784; }
+        .card .icon-placeholder { width: 48px; height: 48px; background: #e8f5e9; color: #2e7d32; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 22px; margin-bottom: 20px; }
+        .card h3 { color: #0d2310; font-size: 20px; font-weight: 700; margin-bottom: 12px; }
+        .card p { color: #556b2f; font-size: 15px; }
+        
+        /* Contact Split Layout */
+        .contact-layout { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; margin-top: 40px; }
+        .info-panel { background: #e8f5e9; border: 1px solid #c8e6c9; padding: 40px; border-radius: 16px; }
+        .info-panel h3 { font-size: 22px; color: #1b5e20; margin-bottom: 20px; }
+        .info-item { margin-bottom: 20px; font-size: 16px; color: #2e7d32; }
+        .info-item strong { color: #0d2310; display: block; margin-bottom: 4px; }
+        
+        .contact-wrapper { background: white; border: 1px solid #cbd5e1; border-radius: 16px; box-shadow: 0 10px 25px -5px rgba(0,0,0,0.05); padding: 40px; }
+        .form-group { margin-bottom: 25px; }
+        label { display: block; margin-bottom: 8px; font-weight: 600; font-size: 14px; color: #2c3e50; }
+        input, textarea { width: 100%; padding: 12px; border: 1px solid #c8e6c9; border-radius: 6px; font-size: 15px; background-color: #fbfdfb; transition: all 0.2s; }
+        input:focus, textarea:focus { outline: none; border-color: #4caf50; background-color: white; box-shadow: 0 0 0 3px rgba(76,175,80,0.1); }
+        button { width: 100%; background: #1b5e20; color: white; border: none; padding: 14px; font-size: 16px; font-weight: 700; border-radius: 6px; cursor: pointer; transition: background 0.2s; }
+        button:hover { background: #0d2310; }
+        
+        /* Corporate Footer */
+        footer { background: #0d2310; color: #a5d6a7; text-align: center; padding: 40px 20px; border-top: 3px solid #4caf50; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="brand-box">
+                <!-- Logo Image Injection Layer -->
+                <img src="logo.png" alt="Teelo Agro Logo" class="company-logo" onerror="this.style.display='none'">
+                <div class="logo">Teelo<span>Agro</span></div>
+            </div>
+            <nav>
+                <a href="#about">About Silage</a>
+                <a href="#products">Our Features</a>
+                <a href="#contact">Contact & Orders</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h2>Premium Quality Silage For Your Livestock</h2>
+        <p>Providing highly nutritious, professionally fermented domestic animal food to increase milk production and keep livestock perfectly healthy year-round.</p>
+        <a href="#contact" class="btn">Place an Order</a>
+    </section>
+
+    <div class="container" id="about">
+        <div class="section-header">
+            <h2>About Teelo Agro</h2>
+            <p>Based in the heart of agricultural production, Teelo Agro is dedicated to supplying premium-grade animal silage. Silage is preserved, high-moisture fodder stored safely to retain natural nutrients, serving as an elite feed alternative for dairy cattle, sheep, and other domestic animals.</p>
+        </div>
+    </div>
+
+    <div style="background-color: #ffffff; border-top: 1px solid #c8e6c9; border-bottom: 1px solid #c8e6c9;">
+        <div class="container" id="products">
+            <div class="section-header">
+                <h2>Why Choose Our Silage?</h2>
+                <p>Engineered systematically to ensure premium microbial digestion and superior freshness across farming distribution networks.</p>
+            </div>
+            <div class="services-grid">
+                <div class="card">
+                    <div class="icon-placeholder">🌾</div>
+                    <h3>100% Organic Fodder</h3>
+                    <p>Harvested directly from prime green agricultural crops, preserving essential fibers and core proteins naturally.</p>
+                </div>
+                <div class="card">
+                    <div class="icon-placeholder">🔋</div>
+                    <h3>High Energy Content</h3>
+                    <p>Optimized fermentation parameters ensure excellent metabolic nutrient absorption, boosting livestock vitality.</p>
+                </div>
+                <div class="card">
+                    <div class="icon-placeholder">🛡️</div>
+                    <h3>Long Storage Life</h3>
+                    <p>Packed securely to eliminate mold risks, keeping food fresh and healthy across varying seasons.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container" id="contact">
+        <div class="section-header">
+            <h2>Get In Touch With Us</h2>
+            <p>Have questions or want to buy wholesale silage packages? Reach out to our operational desk directly or drop an immediate inquiry layout below.</p>
+        </div>
+        
+        <div class="contact-layout">
+            <!-- Left Panel: Official Company Details -->
+            <div class="info-panel">
+                <h3>Official Contact Information</h3>
+                <div class="info-item">
+                    <strong>📞 Phone Number</strong>
+                    01799267632
+                </div>
+                <div class="info-item">
+                    <strong>✉️ Email Address</strong>
+                    teeloagro@gmail.com
+                </div>
+                <div class="info-item">
+                    <strong>📍 Plant Location Address</strong>
+                    Shimuliya, Saturiya, Manikganj, Bangladesh
+                </div>
+            </div>
+
+            <!-- Right Panel: Contact Inquiry Form -->
+            <div class="contact-wrapper">
+                <form action="https://formspree.io" method="POST">
+                    <div class="form-group">
+                        <label for="name">Your Name / Farm Title</label>
+                        <input type="text" id="name" name="name" required placeholder="e.g. Karim Rahman">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Contact Email / Phone</label>
+                        <input type="text" id="email" name="email" required placeholder="e.g. 017XXXXXXXX">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Order Quantity / Details</label>
+                        <textarea id="message" name="message" rows="4" required placeholder="Tell us how many tons or bags of silage you require..."></textarea>
+                    </div>
+                    <button type="submit">Send Order Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Teelo Agro | High-Grade Livestock Feed Supply Systems</p>
+        <p>&copy; 2026 Teelo Agro. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
